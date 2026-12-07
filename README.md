@@ -48,11 +48,6 @@ ascii-art-web-stylize/
 └── style/              CSS
 ```
 
-## Authors
-
-- **Naser Alrayes** (nalrayes)
-- **Khalid Albuainain** (kalbuain)
-
 Built at [Reboot01](https://reboot01.com) in Bahrain, part of the 01 Edu curriculum.
 
 Next: [ascii-art-web-docker](https://github.com/NaserAlrayes/ascii-art-web-docker) runs this site in a Docker container.
